@@ -1,6 +1,6 @@
 # Quản lý công việc (Todo List) - Intern Developer Test
 
-Dự án ứng dụng Quản lý công việc (Todo List) được xây dựng với kiến trúc Frontend và Backend tách biệt, đáp ứng hoàn toàn và vượt mức các yêu cầu của bài test Intern Developer.
+Dự án ứng dụng Quản lý công việc (Todo List) được xây dựng với kiến trúc Frontend và Backend tách biệt.
 
 ## 🚀 Công nghệ sử dụng
 
